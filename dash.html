@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+        }
+
+        header {
+            background: #343a40;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 22px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .dashboard-container {
+            padding: 30px;
+        }
+
+        .stats {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .stat-box {
+            background: white;
+            flex: 1;
+            min-width: 200px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .stat-box h2 {
+            margin: 0;
+            font-size: 28px;
+            color: #007bff;
+        }
+
+        .stat-box p {
+            margin: 5px 0 0;
+            color: #555;
+        }
+
+        .content {
+            margin-top: 30px;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .panel {
+            background: white;
+            flex: 1;
+            min-width: 300px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Dashboard</h1>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="login.html">Logout</a>
+    </nav>
+</header>
+
+<div class="dashboard-container">
+
+    <div class="stats">
+        <div class="stat-box">
+            <h2>120</h2>
+            <p>Total Users</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>75</h2>
+            <p>Active Sessions</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>24</h2>
+            <p>New Registrations</p>
+        </div>
+    </div>
+
+    <div class="content">
+        <div class="panel">
+            <h3>Recent Activity</h3>
+            <ul>
+                <li>User John logged in</li>
+                <li>New user registered</li>
+                <li>Password updated</li>
+            </ul>
+        </div>
+
+        <div class="panel">
+            <h3>Notifications</h3>
+            <p>No new notifications.</p>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 My Website | Dashboard
+</footer>
+
+</body>
+</html>
